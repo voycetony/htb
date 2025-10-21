@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html><head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8">
-  <title>HTBnotes.ctb</title>
+
   <meta name="generator" content="CherryTree">
   <link rel="stylesheet" href="HTBnotes.ctb_files/styles4.css" type="text/css">
 </head>
